@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="author" content="Muhammad Afran">
+  <title>Adarsh Prasad | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="logo-container">
+        <div class="social-icons">
+          <a href="https://github.com/afran-263" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/muhammad-afran-a38704322" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+
+            <!-- Hamburger Icon -->
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <!-- Overlay Nav -->
+      <div class="overlay-nav" id="overlay-nav">
+        <div class="close-btn" id="close-btn"><i class="fas fa-times"></i></div>
+        <nav class="side-nav">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+  </div>
+</header>
+
+  <section id="hero">
+    <div class="container">
+      <h2>Hello, I'm Adarsh Prasad</h2>
+      <p class="subtitle">Computer Science Student | Future Software Engineer</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h3>About Me</h3>
+      <p>I'm Adarsh Prasad, a B.Tech Computer Science student at Saintgits College of Engineering with a strong passion for machine learning, artificial intelligence, and software development. I enjoy building intelligent systems, exploring new technologies, and applying theoretical knowledge to practical challenges. With skills in Python, data science, and deep learning frameworks, I’m committed to continuous learning and collaboration. I aim to contribute to innovative tech projects and research that create meaningful impact.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+  <div class="container">
+    <h3>Projects</h3>
+    <div class="grid">
+
+      <div class="card">
+        <h4>SignVisor</h4>
+        <p>SignVisor is a deep learning-powered system for real-time American Sign Language (ASL) to text conversion using computer vision.</p>
+        <p><strong>Tech:</strong> <span>Python, OpenCV, MediaPipe, TensorFlow, NumPy, Matplotlib</span></p>
+                   <a href="https://github.com/afran-263/SignVisor" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+
+      <div class="card">
+        <h4>Emotion Recognition System</h4>
+        <p>A machine learning-based system that classifies human emotions from raw audio input.</p>
+        <p><strong>Tech:</strong> <span>Python, Librosa, Scikit-learn, Matplotlib, Numpy, Pandas</span></p>
+        <a href="https://github.com/afran-263/Speech-Emotion-Classification" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+
+      <div class="card">
+        <h4>Velvet Visions</h4>
+        <p>A complete responsive website built for Velvet Visions, a creative media production studio specializing in photography, videography, and post-production.</p>
+        <p><strong>Tech:</strong><span> HTML, CSS, JavaScript, Bootstrap</span></p>
+        <a href="https://github.com/sharletk/acm-hackathon" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+     </div>
+
+      
+
+    <!-- Show More Button -->
+    <button class="btn show-more-btn" id="show-projects-btn">Show More</button>
+  </div>
+</section>
+
+
+  <section id="experience">
+    <div class="container">
+      <h3>Experience</h3>
+        
+          <div class="experience-item">
+          <h4>Intern – Full Stack Development using Mern</h4>
+          <p class="company">ICT Academy of Kerala – Trivandrum,Kerala &nbsp;|&nbsp; June 2025</p>
+          <ul>
+            <li>Developed web application using MERN stack.</li>
+            <li>Applied concepts of React,MongoDB,Express.js,Node.js.</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <h4>Intern – Google Flutter</h4>
+          <p class="company">Pacelab – Ernakulam, Kerala &nbsp;|&nbsp; July 2024</p>
+          <ul>
+            <li>Built apps using Flutter.</li>
+            <li>Gained hands-on experience in cross-platform mobile app development .</li>
+          </ul>
+        </div>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <div class="container">
+      <h3>Skills</h3>
+      <ul class="skills-list">
+        <li>Python</li>
+        <li>C</li>
+        <li>JAVA</li>
+        <li>HTML/CSS/JS</li>
+        <li>SQL</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <div class="container">
+      <h3>Get in Touch</h3>
+      <form action="https://formspree.io/f/xovwongy" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Adarsh Prasad. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
